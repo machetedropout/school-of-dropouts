@@ -1,6 +1,6 @@
-# School of Dropouts Website
+# School of Dropouts - Compliance Consulting Website
 
-A modern, high-performance website for School of Dropouts (SOD) - a startup consultancy helping entrepreneurs in Botswana start and grow companies.
+A modern, mobile-first website for School of Dropouts compliance consulting services in Botswana. This comprehensive platform helps businesses navigate regulatory requirements, manage tax compliance, and maintain ongoing business operations.
 
 ## 🚀 Built With
 
@@ -11,12 +11,14 @@ A modern, high-performance website for School of Dropouts (SOD) - a startup cons
 
 ## 🎯 Features
 
-- **Responsive Design** - Works perfectly on all devices
-- **SEO Optimized** - Built-in SEO best practices
-- **Fast Performance** - Optimized for speed and user experience
-- **WhatsApp Integration** - Direct customer communication
-- **Blog System** - SEO-ready blog with markdown support
-- **Newsletter Signup** - Lead generation forms
+- **Service Management** - Comprehensive business compliance services
+- **Payment Integration** - Stripe and local mobile money (Orange Money, MyZaka, Smega)
+- **Client Onboarding** - Streamlined client registration and service selection
+- **Mobile Optimized** - Responsive design for Botswana's mobile-first market
+- **Security** - Enterprise-grade security with rate limiting and CSRF protection
+- **Admin Dashboard** - Business analytics and client management
+- **Blog System** - SEO-ready blog with compliance insights
+- **Contact Management** - Multi-channel communication system
 
 ## 📁 Project Structure
 
