@@ -123,8 +123,8 @@ A modern, mobile-first website for School of Dropouts compliance consulting serv
 ## 📞 Support
 
 For questions about this website or School of Dropouts services:
-- **WhatsApp:** [+267 71 234 567](https://wa.me/26771234567)
-- **Email:** hello@schoolofdropouts.co.bw
+- **WhatsApp:** [+267 74 249 333](https://wa.me/26774249333)
+- **Email:** machete@schoolofdropouts.co.bw
 
 ## 📄 License
 
